@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "supercharge/mongodb-github-action",
+    "synced_tag": "1.12.1",
+    "synced_commit": "315db7fe45ac2880b7758f1933e6e5d59afd5e94",
+    "archived": false
+  }
+}
